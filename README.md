@@ -53,11 +53,10 @@
     @media(max-width:760px){.hero-grid,.order{grid-template-columns:1fr}.hero{padding:55px 0}.cards,.samples{grid-template-columns:1fr}.navlinks{gap:12px;font-size:.82rem}.navlinks a:nth-child(2){display:none}section{padding:52px 0}}
   </style>
 
-}
 
-.dp-img {
 
-}
+
+
 
 </head>
 <body>
