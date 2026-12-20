@@ -1,9 +1,9 @@
 
-<html <div class="brand">
-  <img src="dp.jpg" alt="Design With Divya" class="dp-img">
+<html ">
+  
   <span>Design With Divya</span>
 </div>
-<head><link rel="icon" type="image/png" href="dp.jpg">
+<head>
 
  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -54,7 +54,7 @@
     .hint{font-size:.8rem;color:var(--muted);margin:8px 0 0}
     footer{background:#482239;color:#f9eaf0;padding:25px 0;text-align:center;font-size:.9rem}
     @media(max-width:760px){.hero-grid,.order{grid-template-columns:1fr}.hero{padding:55px 0}.cards,.samples{grid-template-columns:1fr}.navlinks{gap:12px;font-size:.82rem}.navlinks a:nth-child(2){display:none}section{padding:52px 0}}
-  </style>.brand {
+  </style>
   display: flex;
   align-items: center;
   gap: 12px;
