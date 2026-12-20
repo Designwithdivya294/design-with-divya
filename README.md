@@ -1,5 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
+
 
   
 </div>
@@ -74,7 +73,7 @@
 </head>
 <body>
 <header><div class="wrap"><nav>
-<a class="brand" href="#"><img src="dp.jpg" alt="Logo" class="dp-img"><span>Design With Divya</span></a>" />
+
 
   <div class="navlinks"><a href="#services">Services</a><a href="#portfolio">Samples</a><a href="#order">Order</a></div>
 </nav></div></header>
