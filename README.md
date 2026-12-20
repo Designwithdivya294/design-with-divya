@@ -1,6 +1,4 @@
-
-<html ">
-  
+<html "
   <span>Design With Divya</span>
 </div>
 <head>
