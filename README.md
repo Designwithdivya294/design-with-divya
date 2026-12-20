@@ -1,5 +1,7 @@
-<html "
-  <span>Design With Divya</span>
+<!DOCTYPE html>
+<html lang="en">
+
+  
 </div>
 <head>
 
@@ -13,7 +15,8 @@
     *{box-sizing:border-box} html{scroll-behavior:smooth}
     body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
     a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
-    header{position:sticky;top:0;background:#fffaf8ed;backdrop-filter:blur(12px);z-index:5;border-bottom:1px solid #eedde4}
+ .brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--plum);font-size:1.15rem;letter-spacing:.2px}
+.dp-img{width:42px;height:42px;border-radius:50%;object-fit:cover;border:2px solid var(--rose)} }
     nav{display:flex;align-items:center;justify-content:space-between;padding:15px 0;gap:18px}
     .brand{font-weight:800;color:var(--plum);font-size:1.15rem;letter-spacing:.2px}
     .navlinks{display:flex;gap:22px;font-size:.93rem;color:#5e4b54}
@@ -71,7 +74,8 @@
 </head>
 <body>
 <header><div class="wrap"><nav>
-  <a class="brand" href="#">Design With Divya</a>
+<a class="brand" href="#"><img src="dp.jpg" alt="Logo" class="dp-img"><span>Design With Divya</span></a>" />
+
   <div class="navlinks"><a href="#services">Services</a><a href="#portfolio">Samples</a><a href="#order">Order</a></div>
 </nav></div></header>
 <main>
