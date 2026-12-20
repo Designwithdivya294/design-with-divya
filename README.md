@@ -101,7 +101,7 @@
       <p><strong>To get started:</strong><br>1. Tell me your video topic.<br>2. Add your channel link (optional).<br>3. Describe the thumbnail you want.</p>
       <p class="hint">Please don't include passwords, private account details or personal phone numbers.</p>
     </div>
-    <form action="https://formsubmit.co/YOUR_EMAIL@gmail.com" method="POST">
+    <form action="https://formsubmit.co/div12397a@gmail.com" method="POST">
       <input type="hidden" name="_subject" value="New thumbnail design request - Design With Divya">
       <input type="hidden" name="_captcha" value="true">
       <input type="hidden" name="_template" value="table">
