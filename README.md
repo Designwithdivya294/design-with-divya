@@ -1,7 +1,4 @@
 
-
-  
-</div>
 <head>
 
  <meta charset="UTF-8">
@@ -63,11 +60,7 @@
 }
 
 .dp-img {
-  width: 45px;
-  height: 45px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 2px solid #e2d9c8;
+
 }
 
 </head>
